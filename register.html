@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Register As Donor - Circulation</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header class="navbar">
+  <div class="logo">🩸</div>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="aboutus.html">About Us</a>
+    <a href="findblood.html">Find Blood</a>
+    <a href="register.html" class="active">Register Now</a>
+  </nav>
+
+  <a href="#login" class="login">Log In</a>
+</header>
+
+<section class="reg-hero">
+  <div class="container">
+    <div class="reg-banner">
+      <h1>Register As Donor</h1>
+    </div>
+
+    <div class="reg-card">
+      <form class="reg-form" action="success.html" method="get">
+        <div class="row">
+          <label>Full Name <span class="required">*</span></label>
+          <div class="two">
+            <input type="text" name="firstname" placeholder="First" required>
+            <input type="text" name="lastname" placeholder="Last Name" required>
+          </div>
+        </div>
+
+        <div class="row">
+          <label>Phone Number <span class="required">*</span></label>
+          <input type="tel" name="phone" placeholder="+63 XXX XXX XXXX" required>
+        </div>
+
+        <div class="row">
+          <label>E mail <span class="required">*</span></label>
+          <input type="email" name="email" placeholder="your.email@example.com" required>
+        </div>
+
+        <div class="row address-row">
+          <label>Address <span class="required">*</span></label>
+          <textarea name="address" placeholder="Complete Address" required></textarea>
+          <label class="age-label">Age <span class="required">*</span></label>
+          <input type="number" name="age" class="age-input" placeholder="Age" min="18" max="65" required>
+        </div>
+
+        <div class="row blood-row">
+          <label>&nbsp;</label>
+          <div class="empty"></div>
+          <label class="blood-label">Blood Group <span class="required">*</span></label>
+          <select name="bloodgroup" class="blood-select" required>
+            <option value="" selected disabled>Select</option>
+            <option>A+</option><option>A-</option>
+            <option>B+</option><option>B-</option>
+            <option>AB+</option><option>AB-</option>
+            <option>O+</option><option>O-</option>
+          </select>
+        </div>
+
+        <div class="row district-state">
+          <label class="district-label">District <span class="required">*</span></label>
+          <select name="district" class="district-select" required>
+            <option value="" selected disabled>Select</option>
+            <option>District 1</option>
+            <option>District 2</option>
+            <option>District 3</option>
+            <option>District 4</option>
+          </select>
+          <label class="state-label">State <span class="required">*</span></label>
+          <select name="state" class="state-select" required>
+            <option value="" selected disabled>Select</option>
+            <option>Bulacan</option>
+            <option>Metro Manila</option>
+            <option>Laguna</option>
+            <option>Cavite</option>
+            <option>Rizal</option>
+          </select>
+        </div>
+
+        <div class="row">
+          <label>PinCode <span class="required">*</span></label>
+          <input type="text" name="pincode" placeholder="Enter pincode" required>
+        </div>
+
+        <div class="row">
+          <label>Last Donation</label>
+          <div class="two">
+            <select name="month">
+              <option value="">Month (Optional)</option>
+              <option>January</option><option>February</option><option>March</option>
+              <option>April</option><option>May</option><option>June</option>
+              <option>July</option><option>August</option><option>September</option>
+              <option>October</option><option>November</option><option>December</option>
+            </select>
+            <select name="year">
+              <option value="">Year (Optional)</option>
+              <option>2024</option><option>2023</option><option>2022</option>
+              <option>2021</option><option>2020</option><option>2019</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="row agree">
+          <input type="checkbox" id="agree" required>
+          <label for="agree">I agree to be contacted by blood recipients in need and confirm that all information provided is accurate. I understand my contact details will be shared with verified users.</label>
+        </div>
+
+        <div class="submit-row">
+          <button class="submit-btn" type="submit">
+            Submit <span class="check">✓</span>
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>
